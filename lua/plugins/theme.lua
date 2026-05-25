@@ -1,0 +1,1 @@
+/home/adilet/.config/omarchy/current/theme/neovim.lua
